@@ -1,0 +1,3 @@
+# My Journal as a software engineer
+
+After graduating from University as a Media Student, I became intrigued by Technology during the pandemic. I was impressed by how quickly and efficiently Tech companies were able to adapt their systems. While I didn't immediately pursue a career in tech, I decided to explore some free courses on Udemy and stumbled upon HTML and CSS. That's where my journey with Web Applications began. Though I still have much to learn, this space will serve as my safe haven. I'm not afraid to make mistakes and learn from them.
